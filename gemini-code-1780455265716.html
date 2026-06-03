@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Eshwar Sports - A Complete Sports Shopee near Raitu Bazar, Shivaji Nagar, Siddipet, Telangana. Best sports equipment, trophies, cricket gear, badminton, uniforms and more.">
+<meta name="keywords" content="Eshwar Sports, Siddipet, Raitu Bazar, Shivaji Nagar, sports shop, cricket equipment, badminton, trophies, sports uniforms">
+<title>Eshwar Sports – A Complete Sports Shopee | Siddipet</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════
+   CSS VARIABLES & RESET
+═══════════════════════════════════ */
+:root {
+  --royal: #0a2472;
+  --royal-mid: #1a3a8f;
+  --royal-light: #2255cc;
+  --gold: #d4a017;
+  --gold-bright: #f5c842;
+  --gold-pale: #fef3c7;
+  --white: #ffffff;
+  --off-white: #f8f9fc;
+  --dark: #0d0d1a;
+  --grey: #6b7280;
+  --light-grey: #e5e8f0;
+  --shadow: 0 8px 40px rgba(10,36,114,0.18);
+  --shadow-gold: 0 4px 20px rgba(212,160,23,0.3);
+  --radius: 14px;
+  --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: var(--white);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ═══════════════════════════════════
+   SCROLLBAR
+═══════════════════════════════════ */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--royal); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ═══════════════════════════════════
+   NAV
+═══════════════════════════════════ */
+#navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(10,36,114,0.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 2px solid var(--gold);
+  transition: var(--transition);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 12px;
+}
+.nav-logo .logo-icon {
+  width: 44px; height: 44px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--royal);
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 1px;
+  box-shadow: 0 0 0 3px rgba(212,160,23,0.3);
+}
+.nav-logo .logo-text { color: var(--white); line-height: 1.2; }
+.nav-logo .logo-text .brand { font-family: 'Bebas Neue', cursive; font-size: 1.5rem; letter-spacing: 2px; color: var(--gold-bright); }
+.nav-logo .logo-text .tagline { font-size: 0.7rem; color: rgba(255,255,255,0.7); letter-spacing: 1px; }
+.nav-links { display: flex; align-items: center; gap: 8px; }
+.nav-links a {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.95rem; font-weight: 600;
+  padding: 8px 16px; border-radius: 8px;
+  transition: var(--transition); letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.nav-links a:hover, .nav-links a.active {
+  background: var(--gold); color: var(--royal); 
+}
+.nav-cta {
+  background: var(--gold) !important; color: var(--royal) !important;
+  font-weight: 700 !important;
+  padding: 9px 20px !important;
+  border-radius: 8px !important;
+}
+.hamburger {
+  display: none; flex-direction: column; gap: 5px; cursor: pointer;
+  padding: 4px;
+}
+.hamburger span {
+  display: block; width: 26px; height: 2px; background: var(--white);
+  border-radius: 2px; transition: var(--transition);
+}
+
+/* ═══════════════════════════════════
+   PAGE SYSTEM
+═══════════════════════════════════ */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ═══════════════════════════════════
+   HERO
+═══════════════════════════════════ */
+#hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #050e2e 0%, #0a2472 40%, #1a3a8f 70%, #0d1f5c 100%);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center;
+  padding-top: 68px;
+}
+.hero-bg-pattern {
+  position: absolute; inset: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(212,160,23,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(212,160,23,0.06) 0%, transparent 40%);
+  pointer-events: none;
+}
+.hero-grid-lines {
+  position: absolute; inset: 0;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-inner {
+  max-width: 1200px; margin: 0 auto; padding: 80px 24px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  position: relative; z-index: 2; width: 100%;
+}
+.hero-content { color: var(--white); }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(212,160,23,0.15);
+  border: 1px solid rgba(212,160,23,0.4);
+  color: var(--gold-bright); padding: 6px 16px; border-radius: 50px;
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeInUp 0.6s ease both;
+}
+.hero-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  line-height: 0.9;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+  animation: fadeInUp 0.7s 0.1s ease both;
+}
+.hero-title .gold { color: var(--gold-bright); }
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-style: italic; color: rgba(255,255,255,0.8);
+  margin-bottom: 20px;
+  animation: fadeInUp 0.7s 0.2s ease both;
+}
+.hero-desc {
+  font-size: 1.05rem; color: rgba(255,255,255,0.65);
+  line-height: 1.7; max-width: 480px;
+  margin-bottom: 36px;
+  animation: fadeInUp 0.7s 0.3s ease both;
+}
+.hero-btns {
+  display: flex; gap: 16px; flex-wrap: wrap;
+  animation: fadeInUp 0.7s 0.4s ease both;
+}
+.btn-primary {
+  background: var(--gold);
+  color: var(--royal);
+  padding: 14px 32px; border-radius: 8px;
+  font-size: 1rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; cursor: pointer; border: none;
+  transition: var(--transition);
+  box-shadow: var(--shadow-gold);
+}
+.btn-primary:hover { background: var(--gold-bright); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(212,160,23,0.5); }
+.btn-outline {
+  background: transparent;
+  color: var(--white); border: 2px solid rgba(255,255,255,0.4);
+  padding: 14px 32px; border-radius: 8px;
+  font-size: 1rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; cursor: pointer;
+  transition: var(--transition);
+}
+.btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.1); }
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 48px;
+  animation: fadeInUp 0.7s 0.5s ease both;
+}
+.stat { text-align: center; }
+.stat .num { font-family: 'Bebas Neue', cursive; font-size: 2.5rem; color: var(--gold-bright); line-height: 1; }
+.stat .lbl { font-size: 0.75rem; color: rgba(255,255,255,0.6); letter-spacing: 1px; text-transform: uppercase; }
+.hero-images {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  animation: fadeInUp 0.7s 0.2s ease both;
+}
+.hero-img-card {
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  position: relative;
+}
+.hero-img-card:first-child { grid-column: 1 / -1; height: 200px; }
+.hero-img-card { height: 150px; }
+.hero-img-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.hero-img-card:hover img { transform: scale(1.06); }
+.hero-img-card::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(10,36,114,0.5) 0%, transparent 60%);
+}
+
+/* ═══════════════════════════════════
+   SECTION COMMONS
+═══════════════════════════════════ */
+section { padding: 80px 24px; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-header { text-align: center; margin-bottom: 56px; }
+.section-eyebrow {
+  display: inline-block;
+  color: var(--royal); font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase;
+  padding: 4px 16px;
+  border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold);
+  margin-bottom: 16px;
+}
+.section-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 1; letter-spacing: 2px; color: var(--royal);
+}
+.section-title .accent { color: var(--gold); }
+.section-sub { color: var(--grey); font-size: 1.05rem; margin-top: 12px; max-width: 560px; margin-left: auto; margin-right: auto; }
+
+/* ═══════════════════════════════════
+   WHY CHOOSE US
+═══════════════════════════════════ */
+#why { background: var(--off-white); }
+.features-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;
+}
+.feature-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  border: 1px solid var(--light-grey);
+  border-top: 4px solid var(--royal);
+  transition: var(--transition);
+  position: relative; overflow: hidden;
+}
+.feature-card::before {
+  content: ''; position: absolute;
+  bottom: 0; right: 0; width: 80px; height: 80px;
+  background: radial-gradient(circle, rgba(212,160,23,0.08) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+  border-top-color: var(--gold);
+}
+.feature-icon { font-size: 2.5rem; margin-bottom: 16px; }
+.feature-title { font-size: 1.2rem; font-weight: 700; color: var(--royal); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+.feature-desc { color: var(--grey); font-size: 0.95rem; line-height: 1.6; }
+
+/* ═══════════════════════════════════
+   CATEGORIES
+═══════════════════════════════════ */
+#categories { background: var(--white); }
+.categories-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;
+}
+.cat-card {
+  border-radius: var(--radius); overflow: hidden;
+  position: relative; cursor: pointer;
+  box-shadow: 0 4px 20px rgba(10,36,114,0.12);
+  transition: var(--transition);
+  aspect-ratio: 4/3;
+}
+.cat-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.cat-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.cat-card:hover img { transform: scale(1.07); }
+.cat-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(10,36,114,0.92) 0%, rgba(10,36,114,0.3) 50%, transparent 100%);
+  display: flex; align-items: flex-end; padding: 24px;
+}
+.cat-info .cat-emoji { font-size: 1.8rem; }
+.cat-info .cat-name { font-family: 'Bebas Neue', cursive; font-size: 1.6rem; color: var(--white); letter-spacing: 2px; line-height: 1; }
+.cat-info .cat-sub { color: var(--gold-bright); font-size: 0.8rem; font-weight: 600; letter-spacing: 1px; }
+
+/* ═══════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════ */
+#testimonials { background: linear-gradient(135deg, #0a2472 0%, #1a3a8f 100%); position: relative; overflow: hidden; }
+#testimonials::before {
+  content: ''; position: absolute; inset: 0;
+  background-image: radial-gradient(circle at 70% 50%, rgba(212,160,23,0.07) 0%, transparent 50%);
+}
+#testimonials .section-eyebrow { color: var(--gold-bright); border-color: var(--gold); }
+#testimonials .section-title { color: var(--white); }
+#testimonials .section-sub { color: rgba(255,255,255,0.65); }
+.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; position: relative; z-index: 1; }
+.testi-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(212,160,23,0.25);
+  border-radius: var(--radius);
+  padding: 28px;
+  backdrop-filter: blur(10px);
+  transition: var(--transition);
+}
+.testi-card:hover { background: rgba(255,255,255,0.13); border-color: rgba(212,160,23,0.5); transform: translateY(-4px); }
+.testi-stars { color: var(--gold-bright); font-size: 1.1rem; margin-bottom: 14px; letter-spacing: 2px; }
+.testi-text { color: rgba(255,255,255,0.9); font-size: 1rem; line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--gold); display: flex; align-items: center; justify-content: center;
+  font-family: 'Bebas Neue', cursive; font-size: 1.2rem; color: var(--royal); flex-shrink: 0;
+}
+.testi-name { font-weight: 700; color: var(--white); font-size: 0.95rem; }
+.testi-loc { color: var(--gold-bright); font-size: 0.78rem; letter-spacing: 0.5px; }
+
+/* ═══════════════════════════════════
+   TRUST BADGE STRIP
+═══════════════════════════════════ */
+#trust-strip {
+  background: var(--gold);
+  padding: 20px 24px;
+}
+.trust-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 32px;
+}
+.trust-item {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--royal); font-weight: 700; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px;
+}
+.trust-item span:first-child { font-size: 1.3rem; }
+
+/* ═══════════════════════════════════
+   CONTACT STRIP
+═══════════════════════════════════ */
+#contact-strip {
+  background: var(--royal); padding: 60px 24px;
+}
+.contact-inner {
+  max-width: 900px; margin: 0 auto; text-align: center;
+}
+.contact-inner h2 {
+  font-family: 'Bebas Neue', cursive; font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--white); letter-spacing: 3px; margin-bottom: 8px;
+}
+.contact-inner p { color: rgba(255,255,255,0.7); margin-bottom: 36px; font-size: 1rem; }
+.contact-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.contact-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(212,160,23,0.3);
+  border-radius: var(--radius); padding: 24px 32px;
+  display: flex; align-items: center; gap: 14px;
+  transition: var(--transition);
+  min-width: 220px;
+  text-decoration: none;
+  color: inherit;
+}
+.contact-card:hover { background: rgba(212,160,23,0.15); border-color: var(--gold); transform: translateY(-2px); }
+.contact-card .icon { font-size: 2rem; }
+.contact-card .info { text-align: left; }
+.contact-card .info .label { font-size: 0.75rem; color: var(--gold-bright); letter-spacing: 1px; text-transform: uppercase; font-weight: 700; }
+.contact-card .info .value { font-size: 1.05rem; color: var(--white); font-weight: 600; margin-top: 2px; }
+
+/* ═══════════════════════════════════
+   GALLERY PAGE
+═══════════════════════════════════ */
+#gallery-page { padding-top: 68px; }
+.gallery-hero {
+  background: linear-gradient(135deg, #0a2472 0%, #1a3a8f 100%);
+  padding: 60px 24px; text-align: center;
+}
+.gallery-hero h1 {
+  font-family: 'Bebas Neue', cursive; font-size: clamp(3rem, 7vw, 5rem);
+  color: var(--white); letter-spacing: 4px;
+}
+.gallery-hero h1 span { color: var(--gold-bright); }
+.gallery-hero p { color: rgba(255,255,255,0.7); margin-top: 8px; font-size: 1rem; }
+
+.gallery-filters {
+  background: var(--off-white); padding: 24px;
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;
+  border-bottom: 2px solid var(--light-grey);
+  position: sticky; top: 68px; z-index: 100;
+}
+.filter-btn {
+  padding: 9px 20px; border-radius: 50px;
+  border: 2px solid var(--light-grey);
+  background: var(--white); color: var(--dark);
+  font-family: 'Rajdhani', sans-serif; font-size: 0.9rem; font-weight: 700;
+  cursor: pointer; transition: var(--transition); letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--royal); color: var(--white); border-color: var(--royal);
+}
+
+.gallery-masonry {
+  max-width: 1200px; margin: 48px auto;
+  padding: 0 24px;
+  columns: 4; column-gap: 16px;
+}
+.gallery-item {
+  break-inside: avoid; margin-bottom: 16px;
+  border-radius: 10px; overflow: hidden;
+  position: relative; cursor: pointer;
+  box-shadow: 0 4px 16px rgba(10,36,114,0.1);
+  transition: var(--transition);
+}
+.gallery-item:hover { transform: scale(1.02); box-shadow: 0 12px 40px rgba(10,36,114,0.25); }
+.gallery-item img { width: 100%; display: block; height: auto; object-fit: cover; }
+.gallery-item .g-overlay {
+  position: absolute; inset: 0;
+  background: rgba(10,36,114,0.8);
+  opacity: 0; transition: var(--transition);
+  display: flex; align-items: center; justify-content: center;
+}
+.gallery-item:hover .g-overlay { opacity: 1; }
+.gallery-item .g-overlay span { font-size: 2.5rem; }
+.gallery-cat-label {
+  position: absolute; bottom: 10px; left: 10px;
+  background: var(--royal); color: var(--gold-bright);
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 4px;
+}
+
+/* Lightbox */
+#lightbox {
+  position: fixed; inset: 0; z-index: 9999;
+  background: rgba(5,14,46,0.97);
+  display: none; align-items: center; justify-content: center;
+  padding: 20px;
+}
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 90vw; max-height: 85vh; border-radius: 10px; box-shadow: 0 20px 80px rgba(0,0,0,0.8); }
+#lightbox-close {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 2.5rem; color: var(--white); cursor: pointer; opacity: 0.7;
+  transition: var(--transition); background: none; border: none;
+  font-family: sans-serif; line-height: 1;
+}
+#lightbox-close:hover { opacity: 1; color: var(--gold-bright); transform: scale(1.2); }
+
+/* ═══════════════════════════════════
+   ABOUT PAGE
+═══════════════════════════════════ */
+#about-page { padding-top: 68px; }
+.about-hero {
+  background: linear-gradient(135deg, #0a2472 0%, #1a3a8f 100%);
+  padding: 60px 24px; text-align: center;
+}
+.about-hero h1 {
+  font-family: 'Bebas Neue', cursive; font-size: clamp(3rem, 7vw, 5rem);
+  color: var(--white); letter-spacing: 4px;
+}
+.about-hero h1 span { color: var(--gold-bright); }
+.about-hero p { color: rgba(255,255,255,0.7); margin-top: 8px; }
+.about-grid {
+  max-width: 1200px; margin: 0 auto; padding: 80px 24px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+}
+.about-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.about-img { border-radius: 12px; overflow: hidden; aspect-ratio: 4/3; box-shadow: var(--shadow); }
+.about-img img { width: 100%; height: 100%; object-fit: cover; }
+.about-img.tall { grid-row: 1 / 3; aspect-ratio: auto; }
+.about-content .eyebrow { color: var(--gold); font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+.about-content h2 { font-family: 'Bebas Neue', cursive; font-size: 3rem; color: var(--royal); letter-spacing: 2px; line-height: 1; margin-bottom: 20px; }
+.about-content p { color: var(--grey); line-height: 1.8; font-size: 1rem; margin-bottom: 16px; }
+.about-offers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 28px; }
+.offer-pill {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--off-white); border-radius: 8px;
+  padding: 10px 14px; font-weight: 600; font-size: 0.9rem;
+  border-left: 3px solid var(--royal); transition: var(--transition);
+}
+.offer-pill:hover { background: var(--royal); color: var(--white); border-left-color: var(--gold); }
+.mission-section { background: var(--off-white); padding: 80px 24px; }
+.mission-inner { max-width: 1200px; margin: 0 auto; }
+.mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 48px; }
+.mission-card {
+  background: var(--white); border-radius: var(--radius);
+  padding: 28px 24px; text-align: center;
+  box-shadow: 0 4px 20px rgba(10,36,114,0.08);
+  border-bottom: 4px solid var(--gold);
+  transition: var(--transition);
+}
+.mission-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.mission-card .m-icon { font-size: 2.8rem; margin-bottom: 12px; }
+.mission-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--royal); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.mission-card p { color: var(--grey); font-size: 0.9rem; line-height: 1.6; }
+
+/* ═══════════════════════════════════
+   FOOTER
+═══════════════════════════════════ */
+footer {
+  background: var(--dark); padding: 48px 24px 24px;
+  border-top: 3px solid var(--gold);
+}
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px;
+  margin-bottom: 36px;
+}
+.footer-brand .brand-name {
+  font-family: 'Bebas Neue', cursive; font-size: 2rem; color: var(--gold-bright);
+  letter-spacing: 3px; line-height: 1;
+}
+.footer-brand .tagline { color: var(--gold); font-style: italic; font-size: 0.85rem; margin-top: 4px; }
+.footer-brand p { color: rgba(255,255,255,0.5); font-size: 0.9rem; line-height: 1.7; margin-top: 16px; }
+.footer-col h4 {
+  color: var(--gold-bright); font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px;
+  padding-bottom: 8px; border-bottom: 1px solid rgba(212,160,23,0.3);
+}
+.footer-col ul li { margin-bottom: 8px; }
+.footer-col ul li a { color: rgba(255,255,255,0.55); font-size: 0.9rem; transition: var(--transition); }
+.footer-col ul li a:hover { color: var(--gold-bright); padding-left: 4px; }
+.footer-col .contact-item { display: flex; gap: 8px; align-items: flex-start; color: rgba(255,255,255,0.55); font-size: 0.9rem; margin-bottom: 10px; }
+.footer-col .contact-item span:first-child { flex-shrink: 0; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;
+  text-align: center; color: rgba(255,255,255,0.35); font-size: 0.82rem; letter-spacing: 0.5px;
+}
+.footer-bottom span { color: var(--gold); }
+
+/* ═══════════════════════════════════
+   FLOATING CALL BUTTON
+═══════════════════════════════════ */
+#call-fab {
+  position: fixed; bottom: 24px; right: 24px; z-index: 999;
+  width: 58px; height: 58px; border-radius: 50%;
+  background: var(--gold); color: var(--royal);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; box-shadow: 0 6px 24px rgba(212,160,23,0.5);
+  cursor: pointer; transition: var(--transition); text-decoration: none;
+  animation: pulse 2s infinite;
+}
+#call-fab:hover { transform: scale(1.12); background: var(--gold-bright); }
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 6px 24px rgba(212,160,23,0.5); }
+  50% { box-shadow: 0 6px 36px rgba(212,160,23,0.8), 0 0 0 8px rgba(212,160,23,0.15); }
+}
+
+/* ═══════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ═══════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════ */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-images { display: none; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-images { display: none; }
+  .gallery-masonry { columns: 2; }
+}
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  .nav-links.open { 
+    display: flex; flex-direction: column; gap: 4px;
+    position: absolute; top: 68px; left: 0; right: 0;
+    background: rgba(10,36,114,0.98);
+    padding: 16px 24px; border-bottom: 2px solid var(--gold);
+  }
+  .hamburger { display: flex; }
+  section { padding: 56px 16px; }
+  .hero-stats { gap: 20px; }
+  .footer-inner { grid-template-columns: 1fr; gap: 28px; }
+  .gallery-masonry { columns: 2; padding: 0 12px; }
+  .about-offers { grid-template-columns: 1fr; }
+  .trust-inner { gap: 18px; }
+}
+@media (max-width: 400px) {
+  .gallery-masonry { columns: 1; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-icon">ES</div>
+      <div class="logo-text">
+        <div class="brand">Eshwar Sports</div>
+        <div class="tagline">A Complete Sports Shopee</div>
+      </div>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#" class="active" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('gallery')">Gallery</a>
+      <a href="#" onclick="showPage('about')">About Us</a>
+      <a href="#" class="nav-cta" onclick="showPage('home'); setTimeout(()=>document.getElementById('contact-strip').scrollIntoView({behavior:'smooth'}),100)">📞 Contact</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════
+     HOME PAGE
+═══════════════════════════════════ -->
+<div class="page active" id="home-page">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">⭐ Best Sports Store in Siddipet</div>
+        <h1 class="hero-title">ESHWAR<br><span class="gold">SPORTS</span></h1>
+        <p class="hero-subtitle">A Complete Sports Shopee</p>
+        <p class="hero-desc">Providing the best sports equipment in Siddipet with quality, trust, and decades of experience. Located near Raitu Bazar, Shivaji Nagar.</p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="showPage('gallery')">🏆 View Gallery</button>
+          <button class="btn-outline" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet', '_blank')">📍 Open Maps</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="num">500+</div><div class="lbl">Products</div></div>
+          <div class="stat"><div class="num">10+</div><div class="lbl">Years Serving</div></div>
+          <div class="stat"><div class="num">4.3★</div><div class="lbl">Google Rating</div></div>
+        </div>
+      </div>
+      <div class="hero-images">
+        <div class="hero-img-card">
+          <img loading="lazy" src="BANNER.jpg" alt="Eshwar Sports - Store Front Showcase">
+        </div>
+        <div class="hero-img-card">
+          <img loading="lazy" src="HIGH QUALITY ENGLISH AND KASHMIR BWILLOW BATS.jpg" alt="Cricket bat collection - DSC, TON, SG brands">
+        </div>
+        <div class="hero-img-card">
+          <img loading="lazy" src="BADMINTON RACKETS.jpg" alt="Badminton rackets collection at Eshwar Sports Siddipet">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div id="trust-strip">
+    <div class="trust-inner">
+      <div class="trust-item"><span>⭐</span><span>Google Rated 4.3 Stars</span></div>
+      <div class="trust-item"><span>🏆</span><span>Siddipet's Trusted Store</span></div>
+      <div class="trust-item"><span>✅</span><span>Quality Guaranteed</span></div>
+      <div class="trust-item"><span>📦</span><span>All Sports Under One Roof</span></div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Why Choose Us</div>
+        <h2 class="section-title">EVERYTHING A <span class="accent">SPORTSPERSON</span> NEEDS</h2>
+        <p class="section-sub">Trusted by athletes, schools, academies, and sports enthusiasts across Siddipet and beyond.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏏</div>
+          <div class="feature-title">Complete Sports Store</div>
+          <div class="feature-desc">From cricket to badminton, volleyball to athletics — we stock everything a sportsperson needs under one roof.</div>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏆</div>
+          <div class="feature-title">Huge Trophy Collection</div>
+          <div class="feature-desc">Hundreds of trophies, shields, medals and plaques for every occasion — sports events, school competitions, and corporate awards.</div>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏸</div>
+          <div class="feature-title">Badminton Stringing Service</div>
+          <div class="feature-desc">Professional racket stringing with advanced automatic stringing machines — the best in Siddipet locality.</div>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">⚽</div>
+          <div class="feature-title">Quality Sports Equipment</div>
+          <div class="feature-desc">Only trusted brands — SG, DSC, TON, MRF, Cosco, Konex, and more. Quality products at every price point.</div>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎽</div>
+          <div class="feature-title">Sports Uniforms</div>
+          <div class="feature-desc">A massive range of sports jerseys, track pants, shorts and team uniforms available in all sizes and colors.</div>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎖️</div>
+          <div class="feature-title">Custom Awards & Medals</div>
+          <div class="feature-desc">Customized trophies and medals with engraving for tournaments, school events, and corporate functions.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED CATEGORIES -->
+  <section id="categories">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Our Products</div>
+        <h2 class="section-title">FEATURED <span class="accent">CATEGORIES</span></h2>
+        <p class="section-sub">Explore our wide range of sports equipment and accessories.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="CRICKET BATS.jpg" alt="Cricket equipment - bats, pads, guards at Eshwar Sports">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🏏</div>
+              <div class="cat-name">Cricket Equipment</div>
+              <div class="cat-sub">Bats · Pads · Guards · Balls</div>
+            </div>
+          </div>
+        </div>
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="BADMINTON RACKETS.jpg" alt="Badminton rackets and accessories at Eshwar Sports Siddipet">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🏸</div>
+              <div class="cat-name">Badminton Equipment</div>
+              <div class="cat-sub">Rackets · Shuttles · Grips</div>
+            </div>
+          </div>
+        </div>
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="MONMENTOOES.jpg" alt="Trophies and awards collection at Eshwar Sports">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🏆</div>
+              <div class="cat-name">Trophies & Awards</div>
+              <div class="cat-sub">Trophies · Shields · Medals</div>
+            </div>
+          </div>
+        </div>
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="JURSEYS COSTUMISABLE.jpg" alt="Sports uniforms and jerseys at Eshwar Sports Siddipet">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🎽</div>
+              <div class="cat-name">Sports Uniforms</div>
+              <div class="cat-sub">Jerseys · Shorts · Track Suits</div>
+            </div>
+          </div>
+        </div>
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="CRICKET BATS AND PADS.jpg" alt="Store interior showing full range of sports products at Eshwar Sports">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🏬</div>
+              <div class="cat-name">Store Collection</div>
+              <div class="cat-sub">Footballs · Volleyballs · Shoes</div>
+            </div>
+          </div>
+        </div>
+        <div class="cat-card reveal" onclick="showPage('gallery')">
+          <img loading="lazy" src="CRICKET PADS.jpg" alt="Cricket caps and protective gear at Eshwar Sports">
+          <div class="cat-overlay">
+            <div class="cat-info">
+              <div class="cat-emoji">🛡️</div>
+              <div class="cat-name">Protective Gear</div>
+              <div class="cat-sub">Helmets · Pads · Caps</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Customer Reviews</div>
+        <h2 class="section-title">WHAT OUR <span class="accent">CUSTOMERS SAY</span></h2>
+        <p class="section-sub">Trusted and loved by athletes and sports enthusiasts across Siddipet.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★☆</div>
+          <div class="testi-text">"This sport store is located in the heart of the town near Shivaji Nagar. All materials available under one roof with great prices. They have a lot of experience in the field."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">L</div>
+            <div>
+              <div class="testi-name">Laxminarasaiah Alladi</div>
+              <div class="testi-loc">📍 Siddipet · 23 Reviews</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Got the badminton stringing done here with the advanced automatic stringing machine which is super good in Siddipet locality. Highly recommended!"</div>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div>
+              <div class="testi-name">Abhilash Varkol</div>
+              <div class="testi-loc">📍 Siddipet · Local Guide · 49 Reviews</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★☆</div>
+          <div class="testi-text">"Best sports shop in Siddipet near Raitu Bazar. All products are available with best quality in sports gear. Brilliant experience and excellent service."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">V</div>
+            <div>
+              <div class="testi-name">Vinukonda Sravan Kumar</div>
+              <div class="testi-loc">📍 Siddipet</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★☆</div>
+          <div class="testi-text">"Quality products and excellent service. All sports materials available under one roof. Truly a complete sports shopee with reasonable pricing!"</div>
+          <div class="testi-author">
+            <div class="testi-avatar">R</div>
+            <div>
+              <div class="testi-name">Ravi Kumar</div>
+              <div class="testi-loc">📍 Siddipet</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Affordable and trusted sports store with great experience. The trophy collection is massive and they do custom awards too. My school orders from here every year."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">S</div>
+            <div>
+              <div class="testi-name">Suresh Reddy</div>
+              <div class="testi-loc">📍 Siddipet</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★☆</div>
+          <div class="testi-text">"Great variety of cricket equipment. Found DSC, TON, SG and MRF bats all at one place. The staff is knowledgeable and helpful. Safe location near Raitu Bazar."</div>
+          <div class="testi-author">
+            <div class="testi-avatar">K</div>
+            <div>
+              <div class="testi-name">Kiran Naik</div>
+              <div class="testi-loc">📍 Siddipet</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div id="contact-strip">
+    <div class="contact-inner">
+      <h2>VISIT ESHWAR SPORTS</h2>
+      <p>Come and explore Siddipet's most complete sports store. We're here to help you play better.</p>
+      <div class="contact-cards">
+        <a href="tel:9440757593" class="contact-card">
+          <div class="icon">📞</div>
+          <div class="info">
+            <div class="label">Call Us</div>
+            <div class="value">9440757593</div>
+          </div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" class="contact-card">
+          <div class="icon">📍</div>
+          <div class="info">
+            <div class="label">Location (Open Map)</div>
+            <div class="value">Near Raitu Bazar, Shivaji Nagar, Siddipet</div>
+          </div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" class="contact-card">
+          <div class="icon">⭐</div>
+          <div class="info">
+            <div class="label">Google Rating</div>
+            <div class="value">★ ★ ★ ★ ☆ 4.3</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════
+     GALLERY PAGE
+═══════════════════════════════════ -->
+<div class="page" id="gallery-page">
+  <div class="gallery-hero">
+    <h1>PHOTO <span>GALLERY</span></h1>
+    <p>Explore our complete range of sports products and store collection</p>
+  </div>
+
+  <div class="gallery-filters">
+    <button class="filter-btn active" onclick="filterGallery('all', this)">All Photos</button>
+    <button class="filter-btn" onclick="filterGallery('trophies', this)">🏆 Trophies</button>
+    <button class="filter-btn" onclick="filterGallery('cricket', this)">🏏 Cricket</button>
+    <button class="filter-btn" onclick="filterGallery('badminton', this)">🏸 Badminton</button>
+    <button class="filter-btn" onclick="filterGallery('uniforms', this)">🎽 Uniforms</button>
+    <button class="filter-btn" onclick="filterGallery('store', this)">🏬 Store</button>
+  </div>
+
+  <div class="gallery-masonry" id="galleryGrid">
+    <div class="gallery-item" data-cat="cricket" onclick="openLightbox(this)">
+      <img loading="lazy" src="HIGH QUALITY ENGLISH AND KASHMIR BWILLOW BATS.jpg" alt="Cricket bat collection - DSC, TON, SG, BAS brands at Eshwar Sports">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Cricket</div>
+    </div>
+
+    <div class="gallery-item" data-cat="badminton" onclick="openLightbox(this)">
+      <img loading="lazy" src="BADMINTON RACKETS.jpg" alt="Badminton rackets - full wall display of rackets and accessories at Eshwar Sports">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Badminton</div>
+    </div>
+
+    <div class="gallery-item" data-cat="trophies" onclick="openLightbox(this)">
+      <img loading="lazy" src="MONMENTOOES.jpg" alt="Trophies and shields display at Eshwar Sports - customizable awards">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Trophies</div>
+    </div>
+
+    <div class="gallery-item" data-cat="uniforms" onclick="openLightbox(this)">
+      <img loading="lazy" src="JURSEYS COSTUMISABLE.jpg" alt="Sports jerseys and uniforms in multiple colors at Eshwar Sports Siddipet">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Uniforms</div>
+    </div>
+
+    <div class="gallery-item" data-cat="store" onclick="openLightbox(this)">
+      <img loading="lazy" src="CRICKET BATS.jpg" alt="Eshwar Sports store interior showing full product range including balls, bats, shoes">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Store</div>
+    </div>
+
+    <div class="gallery-item" data-cat="cricket" onclick="openLightbox(this)">
+      <img loading="lazy" src="CRICKET BATS AND PADS.jpg" alt="Cricket pads and bats - SS, SG, TON brands displayed at Eshwar Sports">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Cricket</div>
+    </div>
+
+    <div class="gallery-item" data-cat="trophies" onclick="openLightbox(this)">
+      <img loading="lazy" src="COSTUMAISABLE MOMENTOS.jpg" alt="Large trophy and medal collection wall at Eshwar Sports Siddipet">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Trophies</div>
+    </div>
+
+    <div class="gallery-item" data-cat="uniforms" onclick="openLightbox(this)">
+      <img loading="lazy" src="CRICKET PADS.jpg" alt="Cricket protective gear stacked at Eshwar Sports">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Uniforms</div>
+    </div>
+
+    <div class="gallery-item" data-cat="store" onclick="openLightbox(this)">
+      <img src="BANNER.jpg" alt="Eshwar Sports Store Front - Complete Sports Shopee Siddipet" loading="lazy">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Store</div>
+    </div>
+
+    <div class="gallery-item" data-cat="cricket" onclick="openLightbox(this)">
+      <img src="HIGH QUALITY ENGLISH AND KASHMIR BWILLOW BATS.jpg" alt="Cricket Bat Bags - DSC, TON, GM, SS, BAS brands at Eshwar Sports Siddipet" loading="lazy">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Cricket</div>
+    </div>
+
+    <div class="gallery-item" data-cat="trophies" onclick="openLightbox(this)">
+      <img src="COSTUMAISABLE MOMENTOS.jpg" alt="Trophies and Medals Wall Collection at Eshwar Sports Siddipet" loading="lazy">
+      <div class="g-overlay"><span>🔍</span></div>
+      <div class="gallery-cat-label">Trophies</div>
+    </div>
+  </div>
+
+  <div id="contact-strip" style="margin-top:0">
+    <div class="contact-inner">
+      <h2>VISIT US TODAY</h2>
+      <p>See these products in person at Eshwar Sports, Siddipet</p>
+      <div class="contact-cards">
+        <a href="tel:9440757593" class="contact-card">
+          <div class="icon">📞</div>
+          <div class="info"><div class="label">Call Us</div><div class="value">9440757593</div></div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" class="contact-card">
+          <div class="icon">📍</div>
+          <div class="info"><div class="label">Location</div><div class="value">Near Raitu Bazar, Shivaji Nagar, Siddipet</div></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════
+     ABOUT PAGE
+═══════════════════════════════════ -->
+<div class="page" id="about-page">
+  <div class="about-hero">
+    <h1>ABOUT <span>US</span></h1>
+    <p>Our story, mission, and commitment to sports in Siddipet</p>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-images">
+      <div class="about-img tall">
+        <img loading="lazy" src="BANNER.jpg" alt="Inside Eshwar Sports store - comprehensive sports product range">
+      </div>
+      <div class="about-img">
+        <img loading="lazy" src="MONMENTOOES.jpg" alt="Trophy collection at Eshwar Sports">
+      </div>
+      <div class="about-img">
+        <img loading="lazy" src="HIGH QUALITY ENGLISH AND KASHMIR BWILLOW BATS.jpg" alt="Cricket bats at Eshwar Sports Siddipet">
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <div class="eyebrow">Our Story</div>
+      <h2>ABOUT ESHWAR SPORTS</h2>
+      <p>Eshwar Sports is one of Siddipet's most trusted sports stores, offering a wide range of sports equipment, uniforms, trophies, medals, and sports accessories. We have been serving athletes, students, schools, and sports enthusiasts for many years.</p>
+      <p>Located near Raitu Bazar, Shivaji Nagar, Siddipet, Telangana, our store carries everything from professional cricket gear to badminton rackets, volleyball equipment to custom trophies — all under one roof with a commitment to quality and customer satisfaction.</p>
+      <p>We take pride in stocking top brands like DSC, TON, SG, MRF, SS, Cosco, Konex, Sparx, and many more, ensuring our customers always find what they need at the right quality.</p>
+      <div class="about-offers">
+        <div class="offer-pill">🏏 Cricket Equipment</div>
+        <div class="offer-pill">🏸 Badminton Equipment</div>
+        <div class="offer-pill">🏐 Volleyball Equipment</div>
+        <div class="offer-pill">🎽 Sports Uniforms</div>
+        <div class="offer-pill">🏆 Trophies & Awards</div>
+        <div class="offer-pill">🎖️ Custom Medals</div>
+        <div class="offer-pill">👟 Sports Footwear</div>
+        <div class="offer-pill">🏫 School Sports</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mission-section">
+    <div class="mission-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Our Values</div>
+        <h2 class="section-title">EXPERIENCE, <span class="accent">TRUST & QUALITY</span></h2>
+        <p class="section-sub">The pillars that define Eshwar Sports and our relationship with every customer.</p>
+      </div>
+      <div class="mission-grid">
+        <div class="mission-card reveal">
+          <div class="m-icon">🤝</div>
+          <h3>Trusted Store</h3>
+          <p>Years of experience serving Siddipet's sports community with honesty and dedication.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="m-icon">✅</div>
+          <h3>Quality Products</h3>
+          <p>Only authentic, quality sports equipment from verified manufacturers and top brands.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="m-icon">🏆</div>
+          <h3>Large Collection</h3>
+          <p>500+ products spanning cricket, badminton, volleyball, athletics, trophies, and more.</p>
+        </div>
+        <div class="mission-card reveal">
+          <div class="m-icon">😊</div>
+          <h3>Customer First</h3>
+          <p>Our customers' satisfaction is our top priority — consistently rated 4.3 stars on Google.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="contact-strip">
+    <div class="contact-inner">
+      <h2>GET IN TOUCH</h2>
+      <p>Visit us at Eshwar Sports, Siddipet or give us a call</p>
+      <div class="contact-cards">
+        <a href="tel:9440757593" class="contact-card">
+          <div class="icon">📞</div>
+          <div class="info"><div class="label">Phone</div><div class="value">9440757593</div></div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" class="contact-card">
+          <div class="icon">📍</div>
+          <div class="info"><div class="label">Address</div><div class="value">Near Raitu Bazar, Shivaji Nagar, Siddipet</div></div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" class="contact-card">
+          <div class="icon">🏪</div>
+          <div class="info"><div class="label">Store Map</div><div class="value">Eshwar Sports Direct</div></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- FOOTER (shared) -->
+<footer id="main-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-name">ESHWAR SPORTS</div>
+      <div class="tagline">A Complete Sports Shopee</div>
+      <p>Serving sports enthusiasts in Siddipet with quality, trust, and experience. Your one-stop destination for all sports needs.</p>
+      <div style="margin-top:20px">
+        <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(212,160,23,0.15);border:1px solid rgba(212,160,23,0.4);border-radius:8px;padding:10px 16px">
+          <span style="color:#f5c842;font-size:1rem">★ ★ ★ ★ ☆</span>
+          <div>
+            <div style="color:#f5c842;font-size:0.7rem;font-weight:700;letter-spacing:1px;text-transform:uppercase">Customer Rated</div>
+            <div style="color:rgba(255,255,255,0.7);font-size:0.75rem">Google Rating: 4.3 Stars</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">🏠 Home</a></li>
+        <li><a href="#" onclick="showPage('gallery')">📸 Gallery</a></li>
+        <li><a href="#" onclick="showPage('about')">ℹ️ About Us</a></li>
+        <li><a href="#" onclick="showPage('home');setTimeout(()=>document.getElementById('contact-strip').scrollIntoView({behavior:'smooth'}),100)">📞 Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('gallery')">Cricket Equipment</a></li>
+        <li><a href="#" onclick="showPage('gallery')">Badminton Gear</a></li>
+        <li><a href="#" onclick="showPage('gallery')">Trophies & Awards</a></li>
+        <li><a href="#" onclick="showPage('gallery')">Sports Uniforms</a></li>
+        <li><a href="#" onclick="showPage('gallery')">Volleyball Equipment</a></li>
+        <li><a href="#" onclick="showPage('gallery')">School Sports</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="contact-item"><span>📞</span><span>9440757593</span></div>
+      <div class="contact-item"><span>📍</span><a href="https://www.google.com/maps/search/?api=1&query=Eshwar+Sports+Near+Raitu+Bazar+Shivaji+Nagar+Siddipet" target="_blank" style="color:rgba(255,255,255,0.55); text-decoration: underline;">Near Raitu Bazar, Shivaji Nagar, Siddipet</a></div>
+      <div class="contact-item"><span>🏪</span><span>Eshwar Sports</span></div>
+      <div class="contact-item"><span>⭐</span><span>Google Rated 4.3 Stars</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © <span>Eshwar Sports</span>. All Rights Reserved. | Shivaji Nagar, Siddipet, Telangana | 
+    Designed with ❤️ for sports excellence
+  </div>
+</footer>
+
+<!-- Floating Call Button -->
+<a href="tel:9440757593" id="call-fab" title="Call Eshwar Sports">📞</a>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <button id="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+
+<script>
+// PAGE NAVIGATION
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(page + '-page').classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  window.scrollTo(0, 0);
+  
+  // Move footer to current page
+  const footer = document.getElementById('main-footer');
+  document.getElementById(page + '-page').appendChild(footer);
+  
+  // Update active nav
+  const links = document.querySelectorAll('.nav-links a');
+  if (page === 'home') links[0].classList.add('active');
+  else if (page === 'gallery') links[1].classList.add('active');
+  else if (page === 'about') links[2].classList.add('active');
+  
+  // Close mobile menu
+  document.getElementById('navLinks').classList.remove('open');
+  
+  // Trigger reveal animations
+  setTimeout(initReveal, 100);
+}
+
+// HAMBURGER MENU
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+
+// GALLERY FILTER
+function filterGallery(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    if (cat === 'all' || item.dataset.cat === cat) {
+      item.style.display = 'block';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+// LIGHTBOX
+function openLightbox(item) {
+  const img = item.querySelector('img');
+  if (!img) return;
+  document.getElementById('lightbox-img').src = img.src;
+  document.getElementById('lightbox-img').alt = img.alt;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('lightbox').addEventListener('click', function(e) {
+  if (e.target === this) closeLightbox();
+});
+
+// SCROLL REVEAL
+function initReveal() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => {
+    el.classList.remove('visible');
+    observer.observe(el);
+  });
+}
+
+// NAVBAR SCROLL EFFECT
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  if (window.scrollY > 40) {
+    nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.3)';
+  } else {
+    nav.style.boxShadow = 'none';
+  }
+});
+
+// INIT
+document.addEventListener('DOMContentLoaded', () => {
+  // Move footer to home page initially
+  document.getElementById('home-page').appendChild(document.getElementById('main-footer'));
+  initReveal();
+  
+  // Keyboard close lightbox
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+});
+</script>
+</body>
+</html>
